@@ -1,0 +1,7 @@
+From the user's perspective: we run an executable either in batch or interactive mode. If batch, then after the executable user writes the name of the file he wants to see game of life progression on. Then user sees a screen board, which is 40 by 40 and he sees how the progression is going according to the rules of the game of life. He can stop by ctrl + c. 
+
+If user doesn't use any file, then he enters an interactive menu, where he sees an empty board and an option to choose a command to add, delete, move to next iteration or start an infinite game.
+
+From programmer's perspective: If batchmode, then program reads the whole txt file and at the end starts a new playgame function by p. It starts an infinite loop, which uses a new function that moves us from the current board to a new board that is generated using rules that are coded using simple nested loop and if statement. Inside of this loop, we use another new function called "countn" that is counting the number of alive cells around the current cell. This function returns the count. The code besides the new functuons is the same as lab6.
+
+Validation: I run the program several times in a batch mode using glider.txt and my own scenes. I also run the program several times in an interactive mode and saw it works when we create a scene in the program. 
